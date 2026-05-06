@@ -1,0 +1,59 @@
+{
+  "team_accounts": {
+    "111111111111": {"name": "Team Alpha", "profile": "team-alpha"},
+    "222222222222": {"name": "Team Beta", "profile": "team-beta"},
+    "333333333333": {"name": "Team Gamma", "profile": "team-gamma"},
+    "444444444444": {"name": "Team Delta", "profile": "team-delta"},
+    "555555555555": {"name": "Team Epsilon", "profile": "team-epsilon"},
+    "666666666666": {"name": "Team Zeta", "profile": "team-zeta"},
+    "777777777777": {"name": "Team Eta", "profile": "team-eta"}
+  },
+  "default_pricing": {"input": 0.003, "output": 0.015},
+  "region_pricing": {
+    "us-east-1": {
+      "amazon.nova-micro-v1:0":                       {"input": 0.000035, "output": 0.00014},
+      "amazon.nova-lite-v1:0":                        {"input": 0.00006,  "output": 0.00024},
+      "amazon.nova-pro-v1:0":                         {"input": 0.0008,   "output": 0.0032},
+      "anthropic.claude-haiku-4-5-20251001-v1:0":     {"input": 0.0008,   "output": 0.004},
+      "us.anthropic.claude-haiku-4-5-20251001-v1:0":  {"input": 0.0008,   "output": 0.004},
+      "anthropic.claude-sonnet-4-5-20250514-v1:0":    {"input": 0.003,    "output": 0.015},
+      "us.anthropic.claude-sonnet-4-5-20250929-v1:0": {"input": 0.003,    "output": 0.015},
+      "us.anthropic.claude-sonnet-4-6":               {"input": 0.003,    "output": 0.015},
+      "us.anthropic.claude-opus-4-6":                 {"input": 0.015,    "output": 0.075},
+      "us.anthropic.claude-opus-4-7":                 {"input": 0.015,    "output": 0.075},
+      "meta.llama3-1-70b-instruct-v1:0":              {"input": 0.00072,  "output": 0.00072},
+      "meta.llama3-1-8b-instruct-v1:0":               {"input": 0.00022,  "output": 0.00022},
+      "mistral.mistral-large-2407-v1:0":              {"input": 0.002,    "output": 0.006}
+    },
+    "eu-central-1": {
+      "amazon.nova-micro-v1:0":                       {"input": 0.000035, "output": 0.00014},
+      "amazon.nova-lite-v1:0":                        {"input": 0.00006,  "output": 0.00024},
+      "amazon.nova-pro-v1:0":                         {"input": 0.0008,   "output": 0.0032},
+      "anthropic.claude-haiku-4-5-20251001-v1:0":     {"input": 0.0008,   "output": 0.004},
+      "eu.anthropic.claude-haiku-4-5-20251001-v1:0":  {"input": 0.0008,   "output": 0.004},
+      "anthropic.claude-sonnet-4-5-20250514-v1:0":    {"input": 0.003,    "output": 0.015},
+      "eu.anthropic.claude-sonnet-4-5-20250929-v1:0": {"input": 0.003,    "output": 0.015},
+      "eu.anthropic.claude-sonnet-4-6":               {"input": 0.003,    "output": 0.015},
+      "eu.anthropic.claude-opus-4-6":                 {"input": 0.015,    "output": 0.075},
+      "eu.anthropic.claude-opus-4-7":                 {"input": 0.015,    "output": 0.075},
+      "meta.llama3-1-70b-instruct-v1:0":              {"input": 0.00072,  "output": 0.00072},
+      "meta.llama3-1-8b-instruct-v1:0":               {"input": 0.00022,  "output": 0.00022},
+      "mistral.mistral-large-2407-v1:0":              {"input": 0.002,    "output": 0.006}
+    },
+    "us-west-2": {
+      "amazon.nova-micro-v1:0":                       {"input": 0.000035, "output": 0.00014},
+      "amazon.nova-lite-v1:0":                        {"input": 0.00006,  "output": 0.00024},
+      "amazon.nova-pro-v1:0":                         {"input": 0.0008,   "output": 0.0032},
+      "anthropic.claude-haiku-4-5-20251001-v1:0":     {"input": 0.0008,   "output": 0.004},
+      "us.anthropic.claude-haiku-4-5-20251001-v1:0":  {"input": 0.0008,   "output": 0.004},
+      "anthropic.claude-sonnet-4-5-20250514-v1:0":    {"input": 0.003,    "output": 0.015},
+      "us.anthropic.claude-sonnet-4-5-20250929-v1:0": {"input": 0.003,    "output": 0.015},
+      "us.anthropic.claude-sonnet-4-6":               {"input": 0.003,    "output": 0.015},
+      "us.anthropic.claude-opus-4-6":                 {"input": 0.015,    "output": 0.075},
+      "us.anthropic.claude-opus-4-7":                 {"input": 0.015,    "output": 0.075},
+      "meta.llama3-1-70b-instruct-v1:0":              {"input": 0.00072,  "output": 0.00072},
+      "meta.llama3-1-8b-instruct-v1:0":               {"input": 0.00022,  "output": 0.00022},
+      "mistral.mistral-large-2407-v1:0":              {"input": 0.002,    "output": 0.006}
+    }
+  }
+}
